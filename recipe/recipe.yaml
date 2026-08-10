@@ -26,9 +26,12 @@ package:
 source:
   url: https://github.com/DUNE/dune-justin/archive/refs/tags/${{ tag }}.tar.gz
   sha256: 0e9f72f9e1c8f869af7f42415def5644d8f08c523b6c527b68f580ee778fd564
+  patches:
+    - patches/os_release.patch
+
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
   script: build.sh
